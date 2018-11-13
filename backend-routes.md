@@ -14,6 +14,7 @@
 ### `stocks`
 + `GET /api/stocks` - returns a list of all stocks/companies in database
 + `GET /api/stocks/:id` - returns single stock/company
++ `POST /api/stocks` - add new stock/company
 
 ### `watchlist`
 + `POST /api/watchlist/stocks` - adds a stock to watchlist
