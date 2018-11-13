@@ -34,7 +34,7 @@
 | `watchlist_id`       | integer   | not null, indexed, foreign key |
 | `stock_id`           | integer   | not null, indexed, foreign key |
 | `shares`             | integer   | not null                       |
-| `pricepershare`      | integer   | not null                       |
+| `price_per_share`      | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
