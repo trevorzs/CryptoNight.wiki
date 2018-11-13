@@ -23,7 +23,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/dashboard`
   + `StockIndex`
     + `StockItem`
-+ `/users/:userId`
++ `/stock/:stock_id`
+  + `StockItem`
++ `/users/:user_id`
   + `Dashboard`
   + `Watchlist`
     + `StockItem`
