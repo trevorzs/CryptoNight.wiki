@@ -51,7 +51,6 @@
 | `tag_id`          | integer   | not null, foreign key          |
 | `name`            | string    | not null                       | 
 | `symbol`          | string    | not null                       | 
-| `price`           | integer   | not null                       | 
 | `change`          | string    | not null                       | 
 | `details`         | string    | not null                       |            
 | `created_at`      | datetime  | not null                       |
