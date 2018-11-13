@@ -17,6 +17,6 @@
 + `POST /api/stocks` - add new stock/company
 
 ### `watchlist`
-+ `POST /api/watchlist/stocks` - adds a stock to watchlist
-+ `DELETE /api/watchlist/stocks/:id` - remove stock from watchlist
++ `POST /api/watchlist/:watchlist_id/stocks` - adds a stock to watchlist
++ `DELETE /api/stocks/:id` - remove stock from watchlist
 
