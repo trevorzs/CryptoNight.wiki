@@ -14,8 +14,11 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 + `/`
-  + `Splash`
+  + `Splash` if logged out
+  + `Dashboard` if logged in
   + `Watchlist`
+    + `StockItem`
+      + `Transactions`
 + `/login`
   + `SessionForm`
 + `/signup`
@@ -25,8 +28,4 @@ The following routes, defined in `App`, will render components between `NavBar` 
     + `StockItem`
 + `/stock/:stock_id`
   + `StockItem`
-+ `/users/:user_id`
-  + `Dashboard`
-  + `Watchlist`
-    + `StockItem`
-      + `Transactions`
+
